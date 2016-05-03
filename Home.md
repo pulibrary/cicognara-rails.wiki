@@ -48,3 +48,7 @@ After normalizing the Cicognara numbers in the MARC records (i.e., removing the 
 1. The items appear in the *Catalogo* but are not present in the *fondo Cicognara* in the Vatican;
 2. The items are present in the *fondo Cicognara* but were, for some reason, not microfilmed.
 
+What should be done about these?
+
+* Should Mark Armstrong work through the Master Spreadsheet and other sources to establish possible matches now?
+* How important is it for the application to have at least one MARC record for every *Catalogo* entry?
