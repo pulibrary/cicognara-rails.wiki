@@ -17,7 +17,24 @@ We must establish *correspondences* among them:
 ## Problematic Conditions
 
 ### MARC records without *Catalogo* entries
-There are 14 MARC records that do not correspond with items in the *Catalogo*. (See attached)  Almost all have 'n.C.n.' as a value for the Cicognara number; 'n.C.n.' most likely means 'no Cicognara number.'
+There are 14 MARC records that do not correspond with items in the *Catalogo* (see below).  Almost all have 'n.C.n.' as a value for the Cicognara number; 'n.C.n.' most likely means 'no Cicognara number.'
+
+dcn | voyagerid | cico value
+----- | ------------- | ------------
+cico:cc6 | 8494058 | MFC  128
+cico:55p | 8546077 | n.C.n.
+cico:bc8 | 8546411 | n.C.n.
+cico:czk | 8546424 | n.C.n.
+cico:cnw | 8546390 | n.C.n.
+cico:nnn | 8546392 | n.C.n.
+cico:08p | 8546418 | n.C.n.
+cico:58h | 8546119 | n.C.n.
+cico:mc5 | 8546404 | n.C.n.
+cico:w4z | 8546401 | n.C.n.
+cico:s7x | 8546394 | n.C.n.
+cico:1cn | 8546408 | n.C.n.
+cico:78h | 8546117 | n.C.n.
+cico:0kd | 8546364 | n.C.n.  IV M 61 (3)
 
 Why are these MARC records included?
 
