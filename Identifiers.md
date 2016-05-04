@@ -11,3 +11,5 @@ New, randomly-generated identifiers uniquely identifying each book.  Instead of 
 
 ## Version Numbers
 New, randomly-generated identifiers uniquely identifying each version of a book that is digitized.  Each book will typically have a digitized version of the black-and-white microfiche, plus one or more high quality digitizations of copies of the same book from partner institutions.
+
+![Diagram of entities and identifiers](https://docs.google.com/drawings/d/1_2eLrAScu4RjpUg8RvKw8XMP9pi0HrdTH_pa3Jtx52s/pub?w=336&amp;h=672)
